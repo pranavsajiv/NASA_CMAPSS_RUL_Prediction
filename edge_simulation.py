@@ -9,7 +9,7 @@ import tensorflow as tf
 # CONFIGURATION
 # ==========================================
 THINGSBOARD_HOST = 'demo.thingsboard.io' # Change if using a local/custom instance
-ACCESS_TOKEN = '7aXR6fjYbGc9WPNoTVHW'  # Paste your token from ThingsBoard
+ACCESS_TOKEN = ''  # Paste your token from ThingsBoard
 TEST_FILE = 'CMAPS/test_FD001.txt'
 MODEL_PATH = 'turbofan_model_quantized.tflite'
 SCALER_PATH = 'scaler_params.json'
